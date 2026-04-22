@@ -1,0 +1,33 @@
+### 
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Gustavo",
+  "email": "gustavo@email.com",
+  "senha": "123456"
+}
+
+### 
+
+GET http://localhost:3000/usuarios
+
+### 
+
+GET http://localhost:3000/usuarios/1
+
+### 
+
+PUT http://localhost:3000/usuarios/1
+Content-Type: application/json
+
+{
+  "nome": "Novo Nome",
+  "email": "novo@email.com",
+  "senha": "999"
+}
+
+###
+
+DELETE http://localhost:3000/usuarios/1

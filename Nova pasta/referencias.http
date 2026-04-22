@@ -1,0 +1,31 @@
+###
+
+POST http://localhost:3000/chamados
+Content-Type: application/json
+
+{
+  "titulo": "Computador não liga",
+  "descricao": "Aperto o botão e nada acontece",
+  "usuario_id": 1
+}
+
+###
+
+GET http://localhost:3000/chamados
+
+###
+
+GET http://localhost:3000/chamados/1
+
+### Atualizar chamado
+PUT http://localhost:3000/chamados/1
+Content-Type: application/json
+
+{
+  "titulo": "PC não liga",
+  "descricao": "Sem resposta ao ligar"
+}
+
+###
+
+DELETE http://localhost:3000/chamados/1
